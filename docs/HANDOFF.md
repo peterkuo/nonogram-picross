@@ -53,3 +53,11 @@
 
 - 待 GH 發布員單線執行 `gh repo create`、推送 `main`、啟用 Pages、線上驗收與投遞 `directory-queue`。
 - 待實機驗收項目：iPhone Safari / Android Chrome 手指拖曳繪製手感與 20×20 縮放捲動、主畫面安裝與手動更新、轉正前 5 角色黑盒假人驗貨（Persona QA）。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T13:07:42.940Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/nonogram-picross（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/nonogram-picross/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs nonogram-picross --sync --queue` 投遞至 `webApps` 待合批收錄。
