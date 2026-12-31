@@ -103,7 +103,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Share this app"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -207,7 +208,8 @@ const messages = {
     "shareCustomText": "來挑戰我做的 {size} 數織謎題（破關後才揭曉圖案名稱）：",
     "noCustomYet": "還沒有自製關卡，點下方按鈕就能創作！",
     "genFailed": "目前生成較慢，請再點一次試試。",
-    "zoomPanHint": "可使用 − / + 調整大小"
+    "zoomPanHint": "可使用 − / + 調整大小",
+    "shareApp": "分享這個 App"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -311,7 +313,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "分享这个 App"
   },
   "ja": {
     "name": "日本語",
@@ -415,7 +418,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "このアプリを共有"
   },
   "ko": {
     "name": "한국어",
@@ -519,7 +523,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "이 앱 공유하기"
   },
   "es": {
     "name": "Español",
@@ -623,7 +628,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Compartir esta app"
   },
   "pt": {
     "name": "Português",
@@ -727,7 +733,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Compartilhar este app"
   },
   "fr": {
     "name": "Français",
@@ -831,7 +838,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Partager cette app"
   },
   "de": {
     "name": "Deutsch",
@@ -935,7 +943,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Diese App teilen"
   },
   "it": {
     "name": "Italiano",
@@ -1039,7 +1048,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Condividi questa app"
   },
   "ru": {
     "name": "Русский",
@@ -1143,7 +1153,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Поделиться приложением"
   },
   "tr": {
     "name": "Türkçe",
@@ -1247,7 +1258,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Bu uygulamayı paylaş"
   },
   "ar": {
     "name": "العربية",
@@ -1351,7 +1363,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "شارك هذا التطبيق"
   },
   "hi": {
     "name": "हिन्दी",
@@ -1455,7 +1468,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "यह ऐप शेयर करें"
   },
   "bn": {
     "name": "বাংলা",
@@ -1559,7 +1573,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "এই অ্যাপটি শেয়ার করুন"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -1663,7 +1678,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Bagikan aplikasi ini"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -1767,7 +1783,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "Chia sẻ ứng dụng này"
   },
   "th": {
     "name": "ไทย",
@@ -1871,7 +1888,8 @@ const messages = {
     "shareCustomText": "Try my {size} Nonogram puzzle (title revealed when solved):",
     "noCustomYet": "No custom puzzles yet. Create one below!",
     "genFailed": "Could not generate right now, please retry.",
-    "zoomPanHint": "Use − / + to resize"
+    "zoomPanHint": "Use − / + to resize",
+    "shareApp": "แชร์แอปนี้"
   }
 };
 
